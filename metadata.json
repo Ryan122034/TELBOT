@@ -1,0 +1,5 @@
+{
+  "name": "Telegram Crypto Mini App",
+  "description": "A crypto wallet and market viewer mini-app for Telegram",
+  "requestFramePermissions": []
+}
